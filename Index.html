@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;For My Mom 💖&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #ffe4ec;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1 { font-size: 2.3em; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p { font-size: 18px; max-width: 600px; margin: 12px auto; line-height: 1.6em; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: hotpink;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.heart {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: float 5s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes float {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { transform: translateY(0px) scale(1); opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { transform: translateY(-700px) scale(1.5); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sparkHeart {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: sparkle 1s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes sparkle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { transform: scale(0.5); opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { transform: scale(2); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;audio id="bgMusic" loop autoplay&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;source src="song.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1">&lt;/audio&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- Screen 1 --&gt;</p>
+<p class="p1">&lt;div id="screen1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;Hi Mom 💖&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;I have a very important question for you…&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="nextScreen()"&gt;Next 💕&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- Screen 2 --&gt;</p>
+<p class="p1">&lt;div id="screen2" style="display:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;Will you be my Valentine this year? 💐&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="nextScreen()"&gt;YES 😍&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="nextScreen()"&gt;OF COURSE 💖&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- Screen 3 --&gt;</p>
+<p class="p1">&lt;div id="screen3" style="display:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;You are my favorite Valentine 💝&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>You have always been my safest place.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Your love makes everything feel possible.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>I am so lucky to be your child.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="nextScreen()"&gt;Next 💗&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- Screen 4 --&gt;</p>
+<p class="p1">&lt;div id="screen4" style="display:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;Things I Love About You 💕&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>You care even when you’re tired.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>You love without conditions.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>You make home feel like home.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>And your hugs fix everything.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="nextScreen()"&gt;One more 💖&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- Screen 5 --&gt;</p>
+<p class="p1">&lt;div id="screen5" style="display:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;I Love You, Mom 🌷&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Thank you for always believing in me.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Thank you for your patience and your strength.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>I love you more than words can say.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="finalScreen()"&gt;Forever Your Valentine 💞&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">const bgMusic = document.getElementById("bgMusic");</p>
+<p class="p1">document.addEventListener("click", () =&gt; bgMusic.play().catch(()=&gt;{}));</p>
+<p class="p2"><br></p>
+<p class="p1">let screen = 1;</p>
+<p class="p2"><br></p>
+<p class="p1">function nextScreen() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("screen" + screen).style.display = "none";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>screen++;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("screen" + screen).style.display = "block";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>startFloatingHearts();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function finalScreen() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Happy Valentine’s Day, Mom 💐&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;You will always be my favorite Valentine.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;I love you forever 💖&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.appendChild(bgMusic);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>startFloatingHearts();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function startFloatingHearts() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>for (let i = 0; i &lt; 10; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const heart = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>heart.className = "heart";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>heart.innerText = "💖";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>heart.style.left = Math.random() * window.innerWidth + "px";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>heart.style.fontSize = (20 + Math.random()*20) + "px";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.body.appendChild(heart);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>setTimeout(() =&gt; heart.remove(), 5000);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">document.addEventListener("mousemove", (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const spark = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>spark.className = "sparkHeart";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>spark.innerText = "✨";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>spark.style.left = e.pageX + "px";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>spark.style.top = e.pageY + "px";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>spark.style.color = "hotpink";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.appendChild(spark);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>setTimeout(() =&gt; spark.remove(), 800);</p>
+<p class="p1">});</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
