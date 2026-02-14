@@ -1,151 +1,191 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>For My Mom 💖</title>
+  <meta charset="UTF-8">
+  <title>Happy Valentine, Mom!</title>
   <style>
     body {
-      background: #ffe4ec;
-      font-family: Arial, sans-serif;
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: pink;
+      overflow: hidden;
       text-align: center;
-      padding-top: 50px;
-      overflow-x: hidden;
-      position: relative;
-    }
-    h1 { font-size: 2.3em; }
-    p { font-size: 18px; max-width: 600px; margin: 12px auto; line-height: 1.6em; }
-    button {
-      padding: 12px 20px;
-      margin: 12px;
-      border-radius: 12px;
-      border: none;
-      font-size: 18px;
-      cursor: pointer;
-      background: hotpink;
       color: white;
     }
+
+    .slide {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 2em;
+      padding: 20px;
+      transition: 0.5s;
+    }
+
+    .active {
+      display: flex;
+      animation: fadeIn 1s;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: red;
+      color: white;
+    }
+
+    .hearts {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+    }
+
     .heart {
       position: absolute;
-      font-size: 22px;
-      animation: float 5s linear infinite;
-      pointer-events: none;
+      width: 20px;
+      height: 20px;
+      background: red;
+      transform: rotate(-45deg);
+      animation: floatUp linear infinite;
     }
-    @keyframes float {
-      0% { transform: translateY(0px) scale(1); opacity: 1; }
-      100% { transform: translateY(-700px) scale(1.5); opacity: 0; }
-    }
-    .sparkHeart {
+
+    .heart::before,
+    .heart::after {
+      content: "";
       position: absolute;
-      font-size: 16px;
-      pointer-events: none;
-      animation: sparkle 1s forwards;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
     }
-    @keyframes sparkle {
-      0% { transform: scale(0.5); opacity: 1; }
-      100% { transform: scale(2); opacity: 0; }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 10px;
+      top: 0;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) rotate(-45deg); opacity: 1; }
+      100% { transform: translateY(-500px) rotate(-45deg); opacity: 0; }
+    }
+
+    /* Music control button */
+    #musicBtn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 10px 15px;
+      background: white;
+      color: red;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      z-index: 100;
     }
   </style>
 </head>
-
 <body>
 
-<audio id="bgMusic" loop autoplay>
-  <source src="song.mp3" type="audio/mpeg">
-</audio>
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button id="musicBtn" onclick="toggleMusic()">Play Music</button>
 
-<!-- Screen 1 -->
-<div id="screen1">
-  <h1>Hi Mom 💖</h1>
-  <p>I have a very important question for you…</p>
-  <button onclick="nextScreen()">Next 💕</button>
-</div>
+  <!-- Hearts Animation -->
+  <div class="hearts"></div>
 
-<!-- Screen 2 -->
-<div id="screen2" style="display:none;">
-  <h1>Will you be my Valentine this year? 💐</h1>
-  <button onclick="nextScreen()">YES 😍</button>
-  <button onclick="nextScreen()">OF COURSE 💖</button>
-</div>
+  <!-- Slides -->
+  <div class="slide active">
+    Hi Mom! ❤️
+    <button onclick="nextSlide()">Next</button>
+  </div>
 
-<!-- Screen 3 -->
-<div id="screen3" style="display:none;">
-  <h1>You are my favorite Valentine 💝</h1>
-  <p>
-    You have always been my safest place.<br>
-    Your love makes everything feel possible.<br>
-    I am so lucky to be your child.
-  </p>
-  <button onclick="nextScreen()">Next 💗</button>
-</div>
+  <div class="slide">
+    You are my favorite Valentine always! 💖
+    <button onclick="nextSlide()">Next</button>
+  </div>
 
-<!-- Screen 4 -->
-<div id="screen4" style="display:none;">
-  <h1>Things I Love About You 💕</h1>
-  <p>
-    You care even when you’re tired.<br>
-    You love without conditions.<br>
-    You make home feel like home.<br>
-    And your hugs fix everything.
-  </p>
-  <button onclick="nextScreen()">One more 💖</button>
-</div>
+  <div class="slide">
+    Would you like to be my Valentine this year? 🌹
+    <button onclick="nextSlide()">Next</button>
+  </div>
 
-<!-- Screen 5 -->
-<div id="screen5" style="display:none;">
-  <h1>I Love You, Mom 🌷</h1>
-  <p>
-    Thank you for always believing in me.<br>
-    Thank you for your patience and your strength.<br>
-    I love you more than words can say.
-  </p>
-  <button onclick="finalScreen()">Forever Your Valentine 💞</button>
-</div>
+  <div class="slide">
+    I love you so much! 🥰
+    <button onclick="nextSlide()">Next</button>
+  </div>
 
-<script>
-const bgMusic = document.getElementById("bgMusic");
-document.addEventListener("click", () => bgMusic.play().catch(()=>{}));
+  <div class="slide">
+    Thank you for everything you do for me 💕
+    <button onclick="restartSlides()">Start Over</button>
+  </div>
 
-let screen = 1;
+  <script>
+    // Slide functionality
+    const slides = document.querySelectorAll('.slide');
+    let current = 0;
 
-function nextScreen() {
-  document.getElementById("screen" + screen).style.display = "none";
-  screen++;
-  document.getElementById("screen" + screen).style.display = "block";
-  startFloatingHearts();
-}
+    function nextSlide() {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }
 
-function finalScreen() {
-  document.body.innerHTML = `
-    <h1>Happy Valentine’s Day, Mom 💐</h1>
-    <p>You will always be my favorite Valentine.</p>
-    <p>I love you forever 💖</p>
-  `;
-  document.body.appendChild(bgMusic);
-  startFloatingHearts();
-}
+    function restartSlides() {
+      slides[current].classList.remove('active');
+      current = 0;
+      slides[current].classList.add('active');
+    }
 
-function startFloatingHearts() {
-  for (let i = 0; i < 10; i++) {
-    const heart = document.createElement("div");
-    heart.className = "heart";
-    heart.innerText = "💖";
-    heart.style.left = Math.random() * window.innerWidth + "px";
-    heart.style.fontSize = (20 + Math.random()*20) + "px";
-    document.body.appendChild(heart);
-    setTimeout(() => heart.remove(), 5000);
-  }
-}
+    // Hearts animation
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.animationDuration = 2 + Math.random() * 3 + 's';
+      document.querySelector('.hearts').appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
 
-document.addEventListener("mousemove", (e) => {
-  const spark = document.createElement("div");
-  spark.className = "sparkHeart";
-  spark.innerText = "✨";
-  spark.style.left = e.pageX + "px";
-  spark.style.top = e.pageY + "px";
-  spark.style.color = "hotpink";
-  document.body.appendChild(spark);
-  setTimeout(() => spark.remove(), 800);
-});
-</script>
+    setInterval(createHeart, 300);
 
+    // Music toggle (autoplay-safe)
+    function toggleMusic() {
+      const music = document.getElementById('bgMusic');
+      const btn = document.getElementById('musicBtn');
+      if (music.paused) {
+        music.play().catch(() => {}); // handles autoplay restrictions
+        btn.textContent = "Pause Music";
+      } else {
+        music.pause();
+        btn.textContent = "Play Music";
+      }
+    }
+  </script>
 </body>
 </html>
